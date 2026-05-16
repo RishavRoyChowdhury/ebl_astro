@@ -1,0 +1,15 @@
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Images (not ignored since they appear to be output files)
+# ebl_local.png
+# photoion_rates.png
+# uvb_spectrum.png
+
+# Source files (not ignored)
+# ebl_model.py
+```
